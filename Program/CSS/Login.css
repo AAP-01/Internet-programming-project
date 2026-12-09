@@ -1,0 +1,57 @@
+header
+{
+    border-bottom: 1px solid black;
+    margin: 0px 0px 10px 0px;
+}
+
+ul
+{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+
+.header li
+{
+    display: flex;
+    align-items: center;
+
+}
+
+.header li:hover
+{
+    background-color: gray;
+}
+
+.login-form
+{
+    border: 1px solid black;
+}
+
+.login-form form
+{
+    margin: 10px;
+}
+
+label
+{
+    display: block;
+    margin-top: 10px;
+}
+
+input
+{
+    display: block;
+    margin-bottom: 10px;
+}
+
+.error
+{
+    visibility: hidden;
+    color: red;
+}
+
+.footer li:hover
+{
+    background-color: gray;
+}

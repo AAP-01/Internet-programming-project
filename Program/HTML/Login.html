@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>Goodman Banks</title>
+        <link rel="stylesheet" href="../CSS/Login.css">
+        <script src="../Scripts/Login.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <ul class = "header">
+                <li>
+                    <h1>Goodman Banks</h1>
+                </li>
+                <li>Personal</li>
+                <li>Business</li>
+                <li>Wealth</li>
+                <li>About Goodman Banks</li>
+            </ul>
+        </header>
+
+        <div class = "login-form">
+            <form>
+                <label for="user_id">User ID</label>
+                <input type="email" id="user_id" name="user_id">
+
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password">
+
+                <button type="button" onclick="validateLogin()">Sign In</button>
+
+                <p class = "error">Invalid credentials. Please try again.</p>
+            </form>
+        </div>
+
+        <footer class = "footer">
+            <ul>
+                <li>Security & Privacy</li>
+                <li>Terms & Conditions</li>
+                <li>Accessibility</li>
+                <li>Contact Us</li>
+            </ul>
+
+            <p>© 2024 Goodman Banks. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
