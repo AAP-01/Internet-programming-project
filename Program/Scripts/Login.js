@@ -21,12 +21,14 @@ async function validateLogin()
             profile.username === username &&
             profile.password === password)
         {
+            // Successful login
             // Token and cookie
             const token = crypto.randomUUID();
             document.cookie = `token=${token}; path=/; SameSite=Strict`;
 
             console.log("Sign in successful");
             errorElement.style.visibility = "hidden";
+            window.location.href = "Profile.html";
         }
         else    // Wrong login credentials
         {
