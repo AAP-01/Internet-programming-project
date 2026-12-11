@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Account Details - Goodman Banks</title>
+        <script src="../Scripts/AccountDetails.js"></script>
+    </head>
+    <body onload="loadAccountDetails()">
+        <header>
+            <h1>Goodman Banks</h1>
+            <a href="Login.html">Back to Login</a>
+        </header>
+        <h2>Account Details</h2>
+        <h3>Account Information</h3>
+        <p>Account Type:</p>
+        <p id="accountType"></p>
+        <p>Account ID:</p>
+        <p id="accountId"></p>
+        <p>Current Balance:</p>
+        <p id="accountBalance"></p>
+        <h3>Transaction History</h3>
+        <p>Start Date: <input type="date" id="startDate"></p>
+        <p>End Date: <input type="date" id="endDate"></p>
+        <input type="button" value="Filter" onclick="filterTransactions()">
+        <input type="button" value="Clear Filter" onclick="clearFilter()">
+        <table border="1">
+            <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Balance</th>
+            </tr>
+            <tbody id="transactionList"></tbody>
+        </table>
+        <p id="message"></p>
+    </body>
+</html>
