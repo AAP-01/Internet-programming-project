@@ -1,15 +1,16 @@
 <html>
     <head>
         <title>Goodman Banks</title>
+        <link rel="stylesheet" href="../CSS/Universal.css">
         <link rel="stylesheet" href="../CSS/Profile.css">
         <script src="../Scripts/Profile.js"></script>
     </head>
 
-    <body>
+    <body onload="checkLoginToken()">
         <header>
-            <ul class = "header">
+            <ul>
                 <li>
-                    <h1>Goodman Banks</h1>
+                    <h1 class = "title">Goodman Banks</h1>
                 </li>
                 <li>Personal</li>
                 <li>Business</li>
@@ -18,11 +19,21 @@
             </ul>
         </header>
 
-        <div>
+        <content>
+            <h1 class = "welcome-message">Welcome, [User Name]!</h1>
+            <h2 class = "accounts-title">My Accounts</h2>
 
-        </div>
+            <!-- Profile Section (This part is copied for every account) -->
+            <div class = "accounts-list">
+                <div class = "account" onclick="toAccountDetails()">
+                    <h3 class = "account-type">Chequing</h3> <!-- Account Type -->
+                    <p class = "account-id">1234-5678</p>  <!-- Account ID -->
+                    <p class = "account-balance">$1,234.56</p>    <!-- Account Balance -->
+                </div>
+            </div>
+        </content>
 
-        <footer class = "footer">
+        <footer>
             <ul>
                 <li>Security & Privacy</li>
                 <li>Terms & Conditions</li>

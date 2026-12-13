@@ -1,31 +1,14 @@
-header
+.login-title
 {
-    border-bottom: 1px solid black;
-    margin: 0px 0px 10px 0px;
-}
-
-ul
-{
-    list-style-type: none;
-    display: flex;
-    gap: 50px;
-}
-
-.header li
-{
-    display: flex;
-    align-items: center;
-
-}
-
-.header li:hover
-{
-    background-color: gray;
+    text-align: center;
+    margin-top: 50px;
 }
 
 .login-form
 {
     border: 1px solid black;
+    margin: 0px 400px 0px 400px;
+    padding: 20px;
 }
 
 .login-form form

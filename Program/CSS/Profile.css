@@ -1,0 +1,33 @@
+/* Content */
+.accounts-title, .welcome-message
+{
+    margin: 0px 0px 10px 300px;
+}
+
+/* Account */
+.accounts-list
+{
+    margin: 0px 300px 10px 300px;
+    border: 1px solid black;
+}
+
+.account
+{
+    border-bottom: 1px solid black;
+    margin: 10px;
+}
+
+.account:hover
+{
+    background-color: gray;
+}
+
+h3
+{
+    margin: 0px 0px 10px 0px;
+}
+
+p
+{
+    margin: 0px 0px 0px 0px;
+}

@@ -1,15 +1,16 @@
 <html>
     <head>
         <title>Goodman Banks</title>
+        <link rel="stylesheet" href="../CSS/Universal.css">
         <link rel="stylesheet" href="../CSS/Login.css">
         <script src="../Scripts/Login.js"></script>
     </head>
 
     <body>
         <header>
-            <ul class = "header">
+            <ul>
                 <li>
-                    <h1>Goodman Banks</h1>
+                    <h1 class = "title">Goodman Banks</h1>
                 </li>
                 <li>Personal</li>
                 <li>Business</li>
@@ -18,22 +19,25 @@
             </ul>
         </header>
 
-        <div class = "login-form">
-            <form>
-                <label for="user_id">User ID</label>
-                <input type="email" id="user_id" name="user_id">
+        <content>
+            <h2 class = "login-title">Sign In</h2>
+            <div class = "login-form">
+                <form>
+                    <label for="user_id">User ID</label>
+                    <input type="email" id="user_id" name="user_id">
 
-                <label for="username">Username</label>
-                <input type="text" id="username" name="username">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username">
 
-                <label for="password">Password</label>
-                <input type="password" id="password" name="password">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password">
 
-                <button type="button" onclick="validateLogin()">Sign In</button>
+                    <button type="button" onclick="validateLogin()">Sign In</button>
 
-                <p class = "error">Invalid credentials. Please try again.</p>
-            </form>
-        </div>
+                    <p class = "error">Invalid credentials. Please try again.</p>
+                </form>
+            </div>
+        </content>
 
         <footer class = "footer">
             <ul>
