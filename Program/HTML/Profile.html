@@ -20,17 +20,10 @@
         </header>
 
         <content>
-            <h1 class = "welcome-message">Welcome, [User Name]!</h1>
+            <h1 class = "welcome-message" id="welcomeMessage">Welcome!</h1>
             <h2 class = "accounts-title">My Accounts</h2>
 
-            <!-- Profile Section (This part is copied for every account) -->
-            <div class = "accounts-list">
-                <div class = "account" onclick="toAccountDetails()">
-                    <h3 class = "account-type">Chequing</h3> <!-- Account Type -->
-                    <p class = "account-id">1234-5678</p>  <!-- Account ID -->
-                    <p class = "account-balance">$1,234.56</p>    <!-- Account Balance -->
-                </div>
-            </div>
+            <div class = "accounts-list" id="accountsList"></div>
         </content>
 
         <footer>
