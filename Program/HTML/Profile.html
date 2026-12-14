@@ -3,7 +3,7 @@
         <title>Goodman Banks</title>
         <link rel="stylesheet" href="../CSS/Universal.css">
         <link rel="stylesheet" href="../CSS/Profile.css">
-        <script src="../Scripts/Profile(alternate).js"></script>
+        <script src="../Scripts/Profile.js"></script>
     </head>
 
     <body onload = "checkLogInToken()">
@@ -20,11 +20,11 @@
         </header>
 
         <div class = "content">
-            <h1 class = "welcome-message">Welcome, [User Name]!</h1>
+            <h1 class = "welcome-message" id = "welcomeMessage">Welcome, [User Name]!</h1>
             <h2 class = "accounts-title">My Accounts</h2>
 
             <!-- Profile Section (This part is copied for every account) -->
-            <div class = "accounts-list">
+            <div class = "accounts-list" id = "accountsList">
                 <div class = "account" onclick = "toAccountDetails()">
                     <h3 class = "account-type">Chequing</h3> <!-- Account Type -->
                     <p class = "account-id">1234-5678</p>  <!-- Account ID -->
