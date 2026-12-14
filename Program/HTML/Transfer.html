@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Transfer Money - Goodman Banks</title>
+        <script src="../Scripts/Transfer.js"></script>
+    </head>
+    <body onload="loadTransferPage()">
+        <header>
+            <h1>Goodman Banks</h1>
+            <a href="Profile.html">Back to Profile</a>
+        </header>
+        <h2>Transfer Money</h2>
+        <h3>Transfer Details</h3>
+        <p>From Account:</p>
+        <select id="fromAccount"></select>
+        <p>To Account:</p>
+        <select id="toAccount"></select>
+        <p>Amount:</p>
+        <input type="number" id="transferAmount">
+        <p><input type="button" value="Transfer" onclick="makeTransfer()"></p>
+        <h3>Account Balances</h3>
+        <table border="1">
+            <tr>
+                <th>Account Type</th>
+                <th>Account ID</th>
+                <th>Available Balance</th>
+            </tr>
+            <tbody id="accountList"></tbody>
+        </table>
+        <p id="message"></p>
+    </body>
+</html>

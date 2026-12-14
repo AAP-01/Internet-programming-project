@@ -25,6 +25,7 @@ async function validateLogin()
             // Token and cookie
             const token = crypto.randomUUID();
             document.cookie = `token=${token}; path=/; SameSite=Strict`;
+            document.cookie = `user_id=${userId}; path=/; SameSite=Strict`;
 
             console.log("Sign in successful");
             errorElement.style.visibility = "hidden";

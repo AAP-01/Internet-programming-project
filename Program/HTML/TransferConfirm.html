@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>Transfer Confirmation - Goodman Banks</title>
+        <script src="../Scripts/TransferConfirm.js"></script>
+    </head>
+    <body onload="loadTransferConfirmation()">
+        <header>
+            <h1>Goodman Banks</h1>
+            <a href="Profile.html">Back to Profile</a>
+        </header>
+        <h2>Transfer of Funds Confirmation</h2>
+        <h3>Transfer Successful!</h3>
+        <p>Your funds have been transferred successfully.</p>
+        <h3>Account From</h3>
+        <p>Account Number:</p>
+        <p id="fromAccount"></p>
+        <p>Account Type:</p>
+        <p id="fromAccountType"></p>
+        <p>New Balance:</p>
+        <p id="fromBalance"></p>
+        <h3>Account To</h3>
+        <p>Account Number:</p>
+        <p id="toAccount"></p>
+        <p>Account Type:</p>
+        <p id="toAccountType"></p>
+        <p>New Balance:</p>
+        <p id="toBalance"></p>
+        <h3>Transfer Details</h3>
+        <p>Amount:</p>
+        <p id="transferAmount"></p>
+        <p>Transfer Date:</p>
+        <p id="transferDate"></p>
+        <p>Confirmation Number:</p>
+        <p id="confirmationNumber"></p>
+        <p id="message"></p>
+        <p><input type="button" value="Done" onclick="window.location.href='Profile.html'"></p>
+    </body>
+</html>
