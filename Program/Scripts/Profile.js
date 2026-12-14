@@ -1,23 +1,3 @@
-<<<<<<< HEAD
-function checkLogInToken()
-{
-    console.log("Checking login token...");
-
-    if (true)   // To replace with actual login token check
-    {
-        loadAccounts();
-    }
-}
-
-function toAccountDetails(userId, accountId)
-{
-    const parameters = new URLSearchParams({
-        user_id: userId,
-        account_id: accountId
-    });
-
-    window.location.href = "AccountDetails.html?" + parameters.toString();
-=======
 var userId = "";
 
 function getCookie(cookieName)
@@ -41,7 +21,6 @@ function checkLoginToken()
         return;
     }
     loadAccounts();
->>>>>>> 22223c07412ef5f6032290c5b51bc9e3752bea5c
 }
 
 function loadAccounts()
