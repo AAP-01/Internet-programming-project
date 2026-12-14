@@ -11,7 +11,7 @@ function getCookie(cookieName)
     return "";
 }
 
-function checkLoginToken()
+function checkLogInToken()
 {
     var token = getCookie("token");
     userId = getCookie("user_id");
@@ -20,7 +20,9 @@ function checkLoginToken()
         window.location.href = "Login.html";
         return;
     }
+
     loadAccounts();
+    welcomeUser();
 }
 
 function loadAccounts()
@@ -153,7 +155,7 @@ function loadAccounts()
     };
 
     xhr.send();
-}
+
 function loadAccountBalance(accountId)
 {
     var request = new XMLHttpRequest();
@@ -177,4 +179,10 @@ function loadAccountBalance(accountId)
 function toAccountDetails(accountId)
 {
     window.location.href = "AccountDetails.html?user_id=" + userId + "&account_id=" + accountId;
+}
+
+function welcomeUser()
+{
+    let welcomeMessage = document.getElementById("welcomeMessage");
+    welcomeMessage.textContent = "Welcome, " + userId + "!";
 }

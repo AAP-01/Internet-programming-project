@@ -1,11 +1,26 @@
+function getCookie(cookieName)
+{
+    var cookies = document.cookie.split("; ");
+    for (let i = 0; i < cookies.length; i++)
+    {
+        var nameValue = cookies[i].split("=");
+        if (nameValue[0] == cookieName) return nameValue[1];
+    }
+    return "";
+}
+
 function checkLogInToken()
 {
-    console.log("Checking login token...");
-
-    if (true)   // To replace with actual login token check
+    var token = getCookie("token");
+    userId = getCookie("user_id");
+    if (token == "" || userId == "")    // Verify that the user is logged in by checking if the token and user_id cookies are present
     {
-        loadAccounts();
+        window.location.href = "Login.html";
+        return;
     }
+
+    loadAccounts();
+    welcomeUser();
 }
 
 function toAccountDetails(userId, accountId)
@@ -36,7 +51,7 @@ function loadAccounts()
     xhr.onload = function () {
         if (xhr.status >= 200 && xhr.status < 300)  // Success
         {
-            // Success! Access the parsed JSON via xhr.response
+            // Success, access the parsed JSON via xhr.response
             console.log("Data received:", xhr.response);
 
             const accounts = xhr.response.bank_accounts;    // JSON
@@ -121,4 +136,10 @@ function loadAccounts()
     };
 
     xhr.send();
+}
+
+function welcomeUser()
+{
+    let welcomeMessage = document.getElementById("welcomeMessage");
+    welcomeMessage.textContent = "Welcome, " + userId + "!";
 }
