@@ -30,8 +30,12 @@ function loadAccountDetails()
     var accountId = getParameter("account_id");
     var token = getCookie("token");
     if (userId == "") userId = getCookie("user_id");
-    if (accountId == "") accountId = getCookie("account_id");
-    if (token == "" || userId == "" || accountId == "") window.location.replace("login.html")
+    if (token == "" || userId == "" || accountId == "")
+    {
+        document.getElementById("message").innerHTML = "Please log in to view account details.";
+        window.location.href = "Login.html";
+        return;
+    }
     var profileRequest = new XMLHttpRequest();
     profileRequest.onreadystatechange = function()
     {
@@ -44,7 +48,7 @@ function loadAccountDetails()
                 var accountType = "";
                 if (profile.user_id == userId)
                 {
-                    for (let i = 0; i < profile.bank_accounts.length; i++)
+                    for (var i = 0; i < profile.bank_accounts.length; i++)
                     {
                         if (profile.bank_accounts[i].bank_account_id == accountId)
                         {
@@ -55,14 +59,14 @@ function loadAccountDetails()
                 }
                 if (accountFound == false)
                 {
-                    document.getElementById("message").innerHTML = "Account not found";
+                    document.getElementById("message").innerHTML = "Account not found for this user.";
                     return;
                 }
                 document.getElementById("accountType").innerHTML = accountType;
                 document.getElementById("accountId").innerHTML = accountId;
                 loadTransactions(accountId, userId);
             }
-            else document.getElementById("message").innerHTML = "User not found";
+            else document.getElementById("message").innerHTML = "User profile not found.";
         }
     };
     profileRequest.open("GET", "../JSON/profile_" + userId + ".json", true);
@@ -93,7 +97,6 @@ function loadTransactions(accountId, userId)
                     document.getElementById("accountBalance").innerHTML = "";
                     allTransactions = [];
                     displayTransactions(allTransactions);
-                    document.getElementById("message").innerHTML = "No transaction information found for this account";
                 }
             }
             else
@@ -101,7 +104,6 @@ function loadTransactions(accountId, userId)
                 document.getElementById("accountBalance").innerHTML = "";
                 allTransactions = [];
                 displayTransactions(allTransactions);
-                document.getElementById("message").innerHTML = "No transaction information found for this account";
             }
         }
     };
@@ -120,7 +122,7 @@ function displayTransactions(transactions)
     var message = document.getElementById("message");
     var rows = "";
     var displayed = 0;
-    for (var i = transactions.length - 1; i >= 0; i--)
+    for (let i = transactions.length - 1; i >= 0; i--)
     {
         if (displayed < 20)
         {
@@ -135,7 +137,7 @@ function displayTransactions(transactions)
         }
     }
     transactionList.innerHTML = rows;
-    if (displayed == 0) message.innerHTML = "No transactions found";
+    if (displayed == 0) message.innerHTML = "No transactions found.";
     else message.innerHTML = "";
 }
 
@@ -146,7 +148,7 @@ function filterTransactions()
     var filteredTransactions = [];
     if (startDate != "" && endDate != "" && startDate > endDate)
     {
-        document.getElementById("message").innerHTML = "Start date cannot be after end date";
+        document.getElementById("message").innerHTML = "Start date cannot be after end date.";
         return;
     }
     for (let i = 0; i < allTransactions.length; i++)
