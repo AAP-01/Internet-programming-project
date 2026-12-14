@@ -58,6 +58,9 @@ function loadAccounts()
             let accountsList = document.querySelector(".accounts-list");    // Content tag in the HTML
             accountsList.innerHTML = "";
 
+            const welcomeMessage = xhr.response.username;
+            document.querySelector(".welcome-message").textContent = "Welcome, " + welcomeMessage + "!";
+
             accounts.forEach(account => {
                 // Set up the account in HTML
                 let accountDiv = document.createElement("div");
@@ -136,10 +139,4 @@ function loadAccounts()
     };
 
     xhr.send();
-}
-
-function welcomeUser()
-{
-    let welcomeMessage = document.getElementById("welcomeMessage");
-    welcomeMessage.textContent = "Welcome, " + userId + "!";
 }
