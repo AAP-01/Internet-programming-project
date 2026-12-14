@@ -20,7 +20,6 @@ function checkLogInToken()
     }
 
     loadAccounts();
-    welcomeUser();
 }
 
 function toAccountDetails(userId, accountId)
