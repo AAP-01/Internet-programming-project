@@ -1,14 +1,29 @@
+body
+{
+    background-image: url("../Assets/login-background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+}
+
 .login-title
 {
     text-align: center;
-    margin-top: 50px;
+    margin: 0px;
 }
 
 .login-form
 {
-    border: 1px solid black;
-    margin: 0px 400px 0px 400px;
+    border-radius: 10px;
+    border: 5px solid rgb(168, 168, 168);
+    width: 300px;
+    margin: 100px 100px 0px 0px;
     padding: 20px;
+    background-color: rgba(255, 255, 255);
+    float: right;
+    color: rgb(0, 0, 94);
+    font-size: 16px;
 }
 
 .login-form form
@@ -26,15 +41,13 @@ input
 {
     display: block;
     margin-bottom: 10px;
+    height: 30px;
+    width: 100%;
+    font-size: 16px;
 }
 
 .error
 {
     visibility: hidden;
     color: red;
-}
-
-.footer li:hover
-{
-    background-color: gray;
 }

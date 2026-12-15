@@ -139,3 +139,18 @@ function loadAccounts()
 
     xhr.send();
 }
+
+function toLogin()
+{
+    window.location.href = "Login.html";
+}
+
+function toProfile()
+{
+    window.location.href = "Profile.html";
+}
+
+function toTransfer()
+{
+    window.location.href = "Transfer.html";
+}

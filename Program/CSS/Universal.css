@@ -4,6 +4,8 @@ header
     border-bottom: 1px solid black;
     margin: 0px 0px 10px 0px;
     height: 70px;
+    background-color: rgb(19, 42, 107);
+    color: white;
 }
 
 header ul
@@ -17,12 +19,23 @@ header li
 {
     display: flex;
     align-items: center;
-
+    padding: 0px 10px 0px 10px;
 }
 
-header li:hover
+.header-item button
 {
-    background-color: gray;
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+.header-item:hover
+{
+    background-color: rgb(40, 73, 165);
+    border-radius: 5px;
 }
 
 h1
@@ -36,7 +49,7 @@ body
     display: flex;
     flex-direction: column;
     min-height: 100vh; /* Ensures the body is at least the height of the screen */
-    margin: 0px 8px 0px 8px;
+    margin: 0px;
 }
 
 .content
@@ -47,7 +60,9 @@ body
 /* Footer */
 footer
 {
-    margin: 0px 0px 10px 0px;
+    margin: 0px;
+    background-color: rgba(19, 42, 107);
+    color: white;
 }
 
 footer ul
@@ -55,16 +70,36 @@ footer ul
     list-style-type: none;
     display: flex;
     gap: 50px;
+    margin: 10px 0px 10px 20px;
+    padding: 0px;
 }
 
 footer li
 {
     display: flex;
     align-items: center;
+    padding: 0px 10px 0px 10px;
+    border-radius: 5px;
+    height: 36px;
+}
 
+footer button
+{
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
 }
 
 footer li:hover
 {
-    background-color: gray;
+    background-color: rgb(40, 73, 165);
+}
+
+.copyright
+{
+    margin: 0px 0px 10px 20px;
+    font-size: 12px;
 }

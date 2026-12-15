@@ -159,3 +159,18 @@ function formatCurrency(balance, currency)
 {
     return currency + " $" + Number(balance).toFixed(2);
 }
+
+function toLogin()
+{
+    window.location.href = "Login.html";
+}
+
+function toProfile()
+{
+    window.location.href = "Profile.html";
+}
+
+function toTransfer()
+{
+    window.location.href = "Transfer.html";
+}

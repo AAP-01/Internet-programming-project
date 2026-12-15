@@ -181,6 +181,21 @@ function toAccountDetails(accountId)
     window.location.href = "AccountDetails.html?user_id=" + userId + "&account_id=" + accountId;
 }
 
+function toLogin()
+{
+    window.location.href = "Login.html";
+}
+
+function toProfile()
+{
+    window.location.href = "Profile.html";
+}
+
+function toTransfer()
+{
+    window.location.href = "Transfer.html";
+}
+
 function welcomeUser()
 {
     let welcomeMessage = document.getElementById("welcomeMessage");

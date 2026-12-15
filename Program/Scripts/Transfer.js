@@ -154,3 +154,18 @@ function makeTransfer()
     }
     window.location.href = "TransferConfirm.html?from=" + fromAccount + "&to=" + toAccount + "&amount=" + amount;
 }
+
+function toLogin()
+{
+    window.location.href = "Login.html";
+}
+
+function toProfile()
+{
+    window.location.href = "Profile.html";
+}
+
+function toTransfer()
+{
+    window.location.href = "Transfer.html";
+}
