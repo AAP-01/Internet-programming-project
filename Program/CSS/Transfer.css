@@ -80,6 +80,7 @@ body
     border: 0;
     background-color: transparent;
     font-size: 15px;
+    color: rgb(0, 0, 94);
 }
 
 .account-balances th,
