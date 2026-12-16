@@ -95,6 +95,12 @@ body
     font-size: 15px;
 }
 
+.content .table
+{
+    height: 600px;
+    overflow-y: auto;
+}
+
 .content th, .content td
 {
     padding: 11px 12px;
