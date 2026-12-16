@@ -1,0 +1,126 @@
+body
+{
+    background-image: url("../Assets/background1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+}
+
+.content
+{
+    margin: 10px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 20px;
+    align-items: start;
+    color: rgb(0, 0, 94);
+}
+
+.transfer-money
+{
+    background: white;
+    border-radius: 10px;
+    border: 5px solid rgb(168, 168, 168);
+    padding: 20px;
+    grid-column: 2;
+    width: 500px;
+}
+
+.transfer-money p
+{
+    margin: 20px 0px 0px 0px;
+}
+
+#fromAccount, #toAccount, #transferAmount
+{
+    font-size: 16px;
+}
+
+.transfer-money input[type="button"]
+{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 5px;
+    background-color: rgb(19, 42, 107);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.transfer-money input[type="button"]:hover
+{
+    background-color: rgb(40, 73, 165);
+}
+
+.transfer-money input[type="button"]:focus-visible
+{
+    outline: 3px solid rgb(40, 73, 165);
+    outline-offset: 2px;
+}
+
+.account-balances
+{
+    background-color: white;
+    border-radius: 10px;
+    border: 5px solid rgb(168, 168, 168);
+    padding: 20px;
+    grid-column: 3;
+    justify-self: end;
+}
+
+/* Account balances table */
+.account-balances table
+{
+    width: 100%;
+    border-collapse: collapse;
+    border: 0;
+    background-color: transparent;
+    font-size: 15px;
+}
+
+.account-balances th,
+.account-balances td
+{
+    padding: 12px 14px;
+    border: 0;
+    border-bottom: 1px solid rgb(226, 230, 238);
+}
+
+.account-balances th
+{
+    background-color: transparent;
+    font-weight: bold;
+    text-align: left;
+}
+
+.account-balances tbody tr:hover
+{
+    background-color: rgb(248, 250, 253);
+}
+
+.account-balances th:nth-child(3),
+.account-balances td:nth-child(3)
+{
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* */
+h2
+{
+    margin: 0px 0px 20px 0px;
+}
+
+h3
+{
+    margin: 0px 0px 20px 0px;
+}
+
+.message
+{
+    grid-column: 1 / -1;
+}

@@ -3,6 +3,7 @@
         <title>Account Details - Goodman Banks</title>
         <script src="../Scripts/AccountDetails.js"></script>
         <link rel="stylesheet" href="../CSS/Universal.css">
+        <link rel="stylesheet" href="../CSS/AccountDetails.css">
     </head>
     <body onload="loadAccountDetails()">
         <header>
@@ -10,39 +11,90 @@
                 <li>
                     <h1 class = "title">Goodman Banks</h1>
                 </li>
-                <li>Personal</li>
-                <li>Business</li>
-                <li>Wealth</li>
-                <li>About Goodman Banks</li>
-                <li><a href="Profile.html">Profile</a></li>
-                <li><a href="Transfer.html">Transfer</a></li>
-                <li><a href="Login.html">Log Out</a></li>
+
+                <li class = "header-item">
+                    <button type="button">Personal</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">Business</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">Wealth</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">About Goodman Banks</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toProfile()">Profile</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toTransfer()">Transfer</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toLogin()">Log out</button>
+                </li>
             </ul>
         </header>
 
-        <h2>Account Details</h2>
-        <h3>Account Information</h3>
-        <p>Account Type:</p>
-        <p id="accountType"></p>
-        <p>Account ID:</p>
-        <p id="accountId"></p>
-        <p>Current Balance:</p>
-        <p id="accountBalance"></p>
-        <h3>Transaction History</h3>
-        <p>Start Date: <input type="date" id="startDate"></p>
-        <p>End Date: <input type="date" id="endDate"></p>
-        <input type="button" value="Filter" onclick="filterTransactions()">
-        <input type="button" value="Clear Filter" onclick="clearFilter()">
-        <table border="1">
-            <tr>
-                <th>Date</th>
-                <th>Description</th>
-                <th>Type</th>
-                <th>Amount</th>
-                <th>Balance</th>
-            </tr>
-            <tbody id="transactionList"></tbody>
-        </table>
-        <p id="message"></p>
+        <div class = "content">
+            <h2>Account Details</h2>
+            <h3>Account Information</h3>
+
+            <p>Account Type:</p>
+            <p id="accountType"></p>
+            <p>Account ID:</p>
+            <p id="accountId"></p>
+            <p>Current Balance:</p>
+            <p id="accountBalance"></p>
+
+            <h3>Transaction History</h3>
+            <p>Start Date: <input type="date" id="startDate"></p>
+            <p>End Date: <input type="date" id="endDate"></p>
+
+            <input type="button" value="Filter" onclick="filterTransactions()">
+            <input type="button" value="Clear Filter" onclick="clearFilter()">
+
+            <table border="1">
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Balance</th>
+                </tr>
+                
+                <tbody id="transactionList"></tbody>
+            </table>
+
+            <p id="message"></p>
+        </div>
+
+        <footer>
+            <ul>
+                <li>
+                    <button type="button">Security & Privacy</button>
+                </li>
+
+                <li>
+                    <button type="button">Terms & Conditions</button>
+                </li>
+                
+                <li>
+                    <button type="button">Accessibility</button>
+                </li>
+
+                <li>
+                    <button type="button">Contact Us</button>
+                </li>
+            </ul>
+
+            <p class = "copyright">© 2024 Goodman Banks. All rights reserved.</p>
+        </footer>
     </body>
 </html>

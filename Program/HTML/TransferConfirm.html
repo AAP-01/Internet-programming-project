@@ -3,6 +3,7 @@
         <title>Transfer Confirmation - Goodman Banks</title>
         <script src="../Scripts/TransferConfirm.js"></script>
         <link rel="stylesheet" href="../CSS/Universal.css">
+        <link rel="stylesheet" href="../CSS/TransferConfirm.css">
     </head>
     <body onload="loadTransferConfirmation()">
         <header>
@@ -10,41 +11,96 @@
                 <li>
                     <h1 class = "title">Goodman Banks</h1>
                 </li>
-                <li>Personal</li>
-                <li>Business</li>
-                <li>Wealth</li>
-                <li>About Goodman Banks</li>
-                <li><a href="Profile.html">Profile</a></li>
-                <li><a href="Transfer.html">Transfer</a></li>
-                <li><a href="Login.html">Log Out</a></li>
+
+                <li class = "header-item">
+                    <button type="button">Personal</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">Business</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">Wealth</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button">About Goodman Banks</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toProfile()">Profile</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toTransfer()">Transfer</button>
+                </li>
+
+                <li class = "header-item">
+                    <button type="button" onclick="toLogin()">Log out</button>
+                </li>
             </ul>
         </header>
 
-        <h2>Transfer of Funds Confirmation</h2>
-        <h3>Transfer Successful!</h3>
-        <p>Your funds have been transferred successfully.</p>
-        <h3>Account From</h3>
-        <p>Account Number:</p>
-        <p id="fromAccount"></p>
-        <p>Account Type:</p>
-        <p id="fromAccountType"></p>
-        <p>New Balance:</p>
-        <p id="fromBalance"></p>
-        <h3>Account To</h3>
-        <p>Account Number:</p>
-        <p id="toAccount"></p>
-        <p>Account Type:</p>
-        <p id="toAccountType"></p>
-        <p>New Balance:</p>
-        <p id="toBalance"></p>
-        <h3>Transfer Details</h3>
-        <p>Amount:</p>
-        <p id="transferAmount"></p>
-        <p>Transfer Date:</p>
-        <p id="transferDate"></p>
-        <p>Confirmation Number:</p>
-        <p id="confirmationNumber"></p>
-        <p id="message"></p>
-        <p><input type="button" value="Done" onclick="window.location.href='Profile.html'"></p>
+        <div class = "content">
+            <h2>Transfer of Funds Confirmation</h2>
+            <h3>Transfer Successful!</h3>
+            <p>Your funds have been transferred successfully.</p>
+
+            <h3>Account From</h3>
+            <p>Account Number:</p>
+            <p id="fromAccount"></p>
+
+            <p>Account Type:</p>
+            <p id="fromAccountType"></p>
+
+            <p>New Balance:</p>
+            <p id="fromBalance"></p>
+
+            <h3>Account To</h3>
+            <p>Account Number:</p>
+            <p id="toAccount"></p>
+
+            <p>Account Type:</p>
+            <p id="toAccountType"></p>
+
+            <p>New Balance:</p>
+            <p id="toBalance"></p>
+
+            <h3>Transfer Details</h3>
+            <p>Amount:</p>
+            <p id="transferAmount"></p>
+
+            <p>Transfer Date:</p>
+            <p id="transferDate"></p>
+
+            <p>Confirmation Number:</p>
+            <p id="confirmationNumber"></p>
+
+            <p id="message"></p>
+            <p><input type="button" value="Done" onclick="window.location.href='Profile.html'"></p>
+        </div>
+
+        <footer>
+            <ul>
+                <li>
+                    <button type="button">Security & Privacy</button>
+                </li>
+
+                <li>
+                    <button type="button">Terms & Conditions</button>
+                </li>
+                
+                <li>
+                    <button type="button">Accessibility</button>
+                </li>
+
+                <li>
+                    <button type="button">Contact Us</button>
+                </li>
+            </ul>
+
+            <p class = "copyright">© 2024 Goodman Banks. All rights reserved.</p>
+        </footer>
     </body>
 </html>
